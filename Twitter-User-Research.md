@@ -1,10 +1,8 @@
-Twitter User Experience Research 
-
 We are focusing on black female-identifying politicians.  We need to find out who these women are, their needs and their wants in a tool that will empower them online. 
 
 
 
-Objectives:
+## Objectives:
 
 The gaps I think we have:
 
@@ -17,14 +15,15 @@ The gaps I think we have:
     • What is most important for these people in terms of our idea?
     • Why is this a relevant and urgent project? What are the implications of manifesting this project? 
 
-Hypotheses
+## Hypotheses
 
 Female-identifying people do not carry on using Twitter like they did after being harassed on the platform.
 
 Primary Research
 
-Survey/interview Questions
-About Opt Out 
+## Survey/interview Questions
+
+### About Opt Out 
 
 At Opt Out, we’re aiming to put a stop to the silencing nature of online misogyny.  The General Data Protection Regulation (GDPR) has changed our lives online on social media platforms. We have the right to be forgotten, to see what is being collected about us and to opt out if we wish. The current abuse that the female-identifying community suffer is not avoidable. We see Opt Out as an extension of the GDPR that also protects the human rights of these people online, allowing them to join in respectful online debate once more.
 
@@ -41,7 +40,7 @@ Misogyny is different from sexism. Someone can be misogynistic but not sexist, t
 It’s also important to explain why we have chosen misogyny and not online gender based violence, to tackle first. This is because we are dealing with a very specific problem online form of harassment, the rhetoric used or such things like mob attacks. We are not aiming to remove everything such as revenge porn, not yet anyway.
 
 
-Do you
+### Do you
 
     1. Do you use Twitter for professional purposes?
     2. Do you use Twitter personally?
@@ -57,7 +56,7 @@ Do you
     12. In what ways is your presence different on Twitter now? Both professionally and personally?
 
 (After showing alpha & website)
-Product Opportunity 
+### Product Opportunity 
 
     1. What do you think of the product?
     2. In what ways do you imagine/feel like it would change your cyber experience? In terms of both limitations and freedoms.
@@ -65,7 +64,7 @@ Product Opportunity
     4. What are things that make you nervous about the product?/ what possible tensions do you imagine to occur?
     5. Do you think you would trust this product? please state why
 
-Product Reaction 
+### Product Reaction 
     1. What’s most appealing
     2. What’s the hardest part of this product?
     3. Was there anything missing?
