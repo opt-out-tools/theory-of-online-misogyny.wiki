@@ -19,7 +19,6 @@ The gaps I think we have:
 
 Female-identifying people do not carry on using Twitter like they did after being harassed on the platform.
 
-Primary Research
 
 ## Survey/interview Questions
 
