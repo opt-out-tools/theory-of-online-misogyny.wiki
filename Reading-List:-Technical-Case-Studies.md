@@ -2,7 +2,11 @@ Articles about online misogyny, hate speech or harassment and their technical an
 
 Bouma, G., Ittoo, A., Basile, V., Metais, E., & Wortmann, H. (2014). **Natural Language Processing and Information Systems**. Data and Knowledge Engineering (Vol. 1). Springer International Publishing. https://doi.org/10.1007/978-3-319-91947-8
 
-Davidson, T., Warmsley, D., Macy, M., & Weber, I. (2017). Automated Hate Speech Detection and the Problem of Offensive Language. http://arxiv.org/abs/1703.04009
+Buolamwini, J., & Gebru, T. (2018). Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification∗ Joy. Proceedings of Machine Learning Research, 81, 1–15. https://doi.org/10.2147/OTT.S126905
+
+Caliskan, A., Bryson, J. J., & Narayanan, A. (2017). **Semantics derived automatically from language corpora contain human-like biases**. Science, 356(6334), 183–186. https://arxiv.org/pdf/1608.07187.pdf
+
+Davidson, T., Warmsley, D., Macy, M., & Weber, I. (2017). **Automated Hate Speech Detection and the Problem of Offensive Language**. http://arxiv.org/abs/1703.04009
 
 Frenda, S., Ghanem, B., Montes-Y-Gómez, M., & Rosso, P. (2019). **Online hate speech against women: Automatic identification of misogyny and sexism on twitter**. Journal of Intelligent and Fuzzy Systems, 36(5), 4743–4752. https://doi.org/10.3233/JIFS-179023
 
