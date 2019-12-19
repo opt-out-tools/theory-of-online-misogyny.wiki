@@ -2,6 +2,8 @@ Articles about online misogyny, hate speech or harassment and their technical an
 
 Bouma, G., Ittoo, A., Basile, V., Metais, E., & Wortmann, H. (2014). **Natural Language Processing and Information Systems**. Data and Knowledge Engineering (Vol. 1). Springer International Publishing. https://doi.org/10.1007/978-3-319-91947-8
 
+Davidson, T., Warmsley, D., Macy, M., & Weber, I. (2017). Automated Hate Speech Detection and the Problem of Offensive Language. http://arxiv.org/abs/1703.04009
+
 Frenda, S., Ghanem, B., Montes-Y-Gómez, M., & Rosso, P. (2019). **Online hate speech against women: Automatic identification of misogyny and sexism on twitter**. Journal of Intelligent and Fuzzy Systems, 36(5), 4743–4752. https://doi.org/10.3233/JIFS-179023
 
 Geiger, R. S. (2016). **Bot-based collective blocklists in Twitter: the counterpublic moderation of harassment in a networked public space**. Information Communication and Society, 19(6), 787–803. https://doi.org/10.1080/1369118X.2016.1153700
