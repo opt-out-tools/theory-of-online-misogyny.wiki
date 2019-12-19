@@ -2,7 +2,7 @@ Articles about online misogyny, hate speech or harassment and their technical an
 
 Bouma, G., Ittoo, A., Basile, V., Metais, E., & Wortmann, H. (2014). **Natural Language Processing and Information Systems**. Data and Knowledge Engineering (Vol. 1). Springer International Publishing. https://doi.org/10.1007/978-3-319-91947-8
 
-Buolamwini, J., & Gebru, T. (2018). Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification∗ Joy. Proceedings of Machine Learning Research, 81, 1–15. https://doi.org/10.2147/OTT.S126905
+Buolamwini, J., & Gebru, T. (2018). **Gender Shades: Intersectional Accuracy Disparities in Commercial Gender Classification**. Proceedings of Machine Learning Research, 81, 1–15. https://doi.org/10.2147/OTT.S126905
 
 Caliskan, A., Bryson, J. J., & Narayanan, A. (2017). **Semantics derived automatically from language corpora contain human-like biases**. Science, 356(6334), 183–186. https://arxiv.org/pdf/1608.07187.pdf
 
@@ -28,9 +28,9 @@ Ross, B., Rist, M., Carbonell, G., Cabrera, B., Kurowsky, N., & Wojatzki, M. (20
 
 Silva, L. et al. (2016). **Analyzing the Targets of Hate in Online Social Media**. AAAI ICWSM. https://arxiv.org/pdf/1603.07709.pdf
 
-Waseem, Z., & Hovy, D. (2016). Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter, 88–93. https://www.aclweb.org/anthology/N16-2013.pdf
+Waseem, Z., & Hovy, D. (2016). **Hateful Symbols or Hateful People? Predictive Features for Hate Speech Detection on Twitter**. https://www.aclweb.org/anthology/N16-2013.pdf
 
-Waseem, Z. (2016). Are You a Racist or Am I Seeing Things? Annotator Influence on Hate Speech Detection on Twitter, 138–142. https://www.aclweb.org/anthology/W16-5618.pdf
+Waseem, Z. (2016). **Are You a Racist or Am I Seeing Things? Annotator Influence on Hate Speech Detection on Twitter**. https://www.aclweb.org/anthology/W16-5618.pdf
 
 Xiang, G., Fan, B., Wang, L., Hong, J., & Rose, C. (2012). **Detecting offensive tweets via topical feature discovery over a large scale twitter corpus**. ACM International Conference Proceeding Series, 1980–1984. https://doi.org/10.1145/2396761.2398556
 
