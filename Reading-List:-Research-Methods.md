@@ -43,6 +43,8 @@ Goulden, M. et al. (2017). **Wild interdisciplinarity: ethnography and computer 
 
 Hand, M. & Hillyard, S. (2014). **Big Data? Qualitative Approaches to Digital Research**. Emerald Insight. https://www.emerald.com/insight/publication/doi/10.1108/S1042-3192201413
 
+Hewitt, S., Tiropanis, T., & Bokhove, C. (2016). **The problem of identifying misogynist language on Twitter (and other online social spaces)**. WebSci 2016 - Proceedings of the 2016 ACM Web Science Conference, 333–335. https://doi.org/10.1145/2908131.2908183
+
 Hutchinson, J. (2016). **An introduction to digital media research methods: how to research and the implications of new media data**. Communication, Research & Practice, 2(1), 1–6. https://doi.org/10.1080/22041451.2016.1155307
 
 Lohmeier, C. (2014). **The Researcher and the Never-Ending Field: Reconsidering Big Data and Digital Ethnography**. In Big data? Qualitative approaches to digital research (pp. 75–89). https://doi.org/10.5860/choice.190630
