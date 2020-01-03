@@ -10,6 +10,8 @@ Carstensen, T., & Winker, G. (2012). **Intersektionalität in der Internetforsch
 
 Cooky, C., Linabary, J. R., & Corple, D. J. (2018). **Navigating Big Data dilemmas: Feminist holistic reflexivity in social media research**. Big Data & Society, 5(2), 205395171880773. https://doi.org/10.1177/2053951718807731
 
+Farrell, T., Fernandez, M., Novotny, J., & Alani, H. (2019). Exploring misogyny across the manosphere in reddit. WebSci 2019 - Proceedings of the 11th ACM Conference on Web Science, 87–96. https://sci-hub.tw/10.1145/3292522.3326045
+
 Gunaratnam, Y., & Hamilton, C. (2017). **Introduction: the Wherewithal of Feminist Methods**. Feminist Review, 115(1), 1–12. https://doi.org/10.1057/s41305-017-0023-5
 
 Leurs, K. (2017). **Feminist data studies: Using digital methods for ethical, reflexive and situated socio-cultural research**. Feminist Review, 115(1), 1–15. https://doi.org/10.1057/S41305-017-0043-1
@@ -59,7 +61,7 @@ Murthy, D. (2008). **Digital Ethnography: An Examination of the Use of New Techn
 
 Pearce, W. et al. (2018). **Visual cross-platform analysis: digital methods to research social media images**. Information, Communication & Society, 0(0), 1–20. https://doi.org/10.1080/1369118X.2018.1486871
 
-Rogers, R. (2015). Digital methods for web research. In Emerging Trends in the Behavioral and Social Sciences (pp. 1–22). https://doi.org/10.1002/9781118900772
+Rogers, R. (2015). **Digital methods for web research**. In Emerging Trends in the Behavioral and Social Sciences (pp. 1–22). https://doi.org/10.1002/9781118900772
 
 Shah, N. (2017). **The State of the Internets: Notes for a New Historiography of Technosociality**. In G. Goggin & M. McLelland (Eds.), The Routledge Companion to Global Internet Histories (pp. 49–60). Routledge. https://doi.org/10.4324/9781315748962
 
