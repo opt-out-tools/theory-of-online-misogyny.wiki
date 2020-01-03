@@ -8,6 +8,8 @@ Caliskan, A., Bryson, J. J., & Narayanan, A. (2017). **Semantics derived automat
 
 Davidson, T., Warmsley, D., Macy, M., & Weber, I. (2017). **Automated Hate Speech Detection and the Problem of Offensive Language**. http://arxiv.org/abs/1703.04009
 
+Farrell, T., Fernandez, M., Novotny, J., & Alani, H. (2019). **Exploring misogyny across the manosphere in reddit**. WebSci 2019 - Proceedings of the 11th ACM Conference on Web Science, 87–96. https://sci-hub.tw/10.1145/3292522.3326045
+
 Frenda, S., Ghanem, B., Montes-Y-Gómez, M., & Rosso, P. (2019). **Online hate speech against women: Automatic identification of misogyny and sexism on twitter**. Journal of Intelligent and Fuzzy Systems, 36(5), 4743–4752. https://doi.org/10.3233/JIFS-179023
 
 Geiger, R. S. (2016). **Bot-based collective blocklists in Twitter: the counterpublic moderation of harassment in a networked public space**. Information Communication and Society, 19(6), 787–803. https://doi.org/10.1080/1369118X.2016.1153700
