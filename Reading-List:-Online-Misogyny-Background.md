@@ -20,7 +20,7 @@ Nyst, C. for APC (2014). **End violence: Women’s rights and safety online**. T
 
 Universities UK (2019). **Tackling Online Harassment and Promoting Online Welfare**. https://www.universitiesuk.ac.uk/policy-and-analysis/reports/Documents/2019/tackling-online-harassment.pdf
 
-Van Der Wilk, A. (2018). Cyber violence and hate speech online against women. European Parliament, FEMM committee. http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf
+Van Der Wilk, A. (2018). **Cyber violence and hate speech online against women**. European Parliament, FEMM committee. http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf
 
 
 ## Books & articles on online harassment, hate speech and misogyny
