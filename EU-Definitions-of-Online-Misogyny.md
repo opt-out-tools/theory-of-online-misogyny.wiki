@@ -42,4 +42,35 @@ To be considered as cyber stalking, these acts must take place repeatedly and be
 "Also known as cyber exploitation or ‘revenge porn’, non-con- sensual pornography involves the online distribution of sexually graphic photographs or videos without the consent of the individual in the images."
 
 
+## Council of Europe, Istanbul Convention
+
+While not explicitly concerned with online violence, the Istanbul Convention forms the basis for much of the work/thinking around violence against women that takes place at different European institutions.
+
+Sources:  
+[Istanbul Convention on combating violence against women and domestic violence, 2011](https://www.coe.int/en/web/istanbul-convention/text-of-the-convention)  
+[European Parliament, 2018. Study for the FEMM committee: Cyber violence and hate speech online against women](http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf)
+
+The following definitions from the Istanbul Convention can extend to online violence against women:
+
+### Violence against women
+
+“… is understood as violation of human rights and a form of discrimination against women and shall mean all acts of gender-based violence that result in, or are likely to result in, physical, sexual, psychological or economic harm or suffering to women, including threats of such acts, coercion or arbitrary deprivation of liberty, whether occurring in public or in private life.” (Art. 3a)
+
+### Domestic violence
+
+“all acts of physical, sexual, psychological or economic violence that occur within the family or intimate partner unit or between former or current spouses or partners, whether or not the perpetrator shares or has shared the same residence with the victim.” (Art. 3b)
+
+### Sexual harassment
+
+“any form of unwanted verbal, non-verbal or physical conduct of a sexual nature with the purpose or effect of violating the dignity of a person, in particular when creating an intimidating, hostile, degrading, humiliating or offensive environment” (Art. 40)
+
+### Psychological violence
+
+“the intentional conduct of seriously impairing a person’s psychological integrity through coercion or threats” (Art. 33)
+
+### Stalking
+“repeatedly engaging in threatening conduct directed at another person, causing her or him to fear for her or his safety” (Art. 34) 
+
+
+
 
