@@ -19,7 +19,6 @@ Sources:
 
 Cyber violence is not a separate phenomenon to ‘real world’ violence, as it often follows the same patterns as offline violence."
 
-
 ### Cyber harassment
 "Harassment by means of email, text (or online) messages or the internet. It can take many forms, including but not limited to:
 - Unwanted sexually explicit emails, text (or online) messages;
@@ -40,6 +39,15 @@ To be considered as cyber stalking, these acts must take place repeatedly and be
 
 ### Non-consensual Pornography
 "Also known as cyber exploitation or ‘revenge porn’, non-con- sensual pornography involves the online distribution of sexually graphic photographs or videos without the consent of the individual in the images."
+
+## Council of Europe, Gender Equality Strategy
+
+Source:  
+[Factsheet Combating Sexist Hate Speech, 2016](https://rm.coe.int/CoERMPublicCommonSearchServices/DisplayDCTMContent?documentId=0900001680651592)
+
+### Sexist hate speech
+
+"is one of the expressions of sexism, which can be defined as any supposition, belief, assertion, gesture or act that is aimed at expressing contempt towards  a  person,  based  on  her  or  his  sex  or  gender,  or  to  consider  that  person  as  inferior  or  essentially  reduced  to  her  or  his  sexual  dimension.  Sexist  hate  speech  includes  expressions  which  spread,  incite,  promote  or  justify  hatred  based  on  sex."
 
 
 ## Council of Europe, Istanbul Convention
@@ -72,5 +80,25 @@ The following definitions from the Istanbul Convention can extend to online viol
 “repeatedly engaging in threatening conduct directed at another person, causing her or him to fear for her or his safety” (Art. 34) 
 
 
+## Council of Europe, Budapest Convention
+
+While neither the [Budapest Convention on Cybercrime](https://www.coe.int/en/web/conventions/full-list/-/conventions/treaty/185), nor the [Additional Protocol](https://www.coe.int/en/web/conventions/full-list/-/conventions/treaty/189) on racist/xenophobic acts make explicit mention of online violence against women, the Working Group on cyberbullying and other forms of online violence at the Council of Europe CyberCrime Convention Committee has drafted a [Mapping study on cyberviolence (2018)](https://rm.coe.int/t-cy-2017-10-cbg-study/16808b72da) which defines "cyberviolence".
+
+### Cyberviolence  
+
+"the  use of  computer  systems  to  cause, facilitate,  or  threaten violence against individuals that results in, or  is likely to result in, physical, sexual, psychological or  economic  harm  or  suffering  and  may  include  the  exploitation  of  the  individual’s circumstances, characteristics or vulnerabilities."
+
+Interestingly, the authors of the mapping study state in a footnote that “this working definition is an adaptation of the 'cyber' context of the definition of violence against women of Article 3 of the Istanbul Convention." (see above)
+
+From a feminist perspective, we might ponder how stripping a definition of its ties to gender and women seems to be what makes it "cyber".  
+
+More granular definitions from the same mapping study in the following section.
+
+## Council of Europe, CyberCrime Convention Committee
+
+Source:  
+[Mapping study on cyberviolence, 2018](https://rm.coe.int/t-cy-2017-10-cbg-study/16808b72da)
+
+[WORK IN PROGRESS]
 
 
