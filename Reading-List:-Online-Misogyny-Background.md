@@ -6,7 +6,11 @@ An list of resources that provide a general background to online misogyny.
 
 Amnesty International (2018). **#ToxicTwitter: Violence and Abuse Against Women Online**. https://www.amnestyusa.org/wp-content/uploads/2018/03/Toxic-Twitter.pdf
 
+Dragiewicz, M., Burgess, J., Matamoros-Fernández, A., Salter, M., Suzor, N. P., Woodlock, D., & Harris, B. (2018). **Technology facilitated coercive control: domestic violence and the competing roles of digital media platforms**. Feminist Media Studies, 18(4), 609–625. https://doi.org/10.1080/14680777.2018.1447341
+
 Duggan, M.(2017). **Online Harassment**. Pew Research Center. https://www.pewresearch.org/internet/2017/07/11/online-harassment-2017/
+
+Easter, B. (2018). **“Feminist_brevity_in_light_of_masculine_long-windedness:” code, space, and online misogyny**. Feminist Media Studies, 18(4), 675–685. https://doi.org/10.1080/14680777.2018.1447335
 
 European Union Agency for Fundamental Rights. (2014). **Violence against women: An EU-wide survey**. Publications Office of the European Union,. Vienna: European Union Agency for Fundamental Rights. https://fra.europa.eu/sites/default/files/fra_uploads/fra-2014-vaw-survey-main-results-apr14_en.pdf
 
@@ -35,6 +39,10 @@ Faris, R., & Joo, D. (2016). Understanding Harmful Speech Online (Vol. 2016–21
 
 Fox, J., Cruz, C., Lee, J. Y., & Hall, D. (2015). **Perpetuating online sexism offline: Anonymity, interactivity, and the effects of sexist hashtags on social media**. Computers in Human Behavior, 52, 436–442. https://doi.org/10.1016/j.chb.2015.06.024
 
+Gardiner, B. (2018). **“It’s a terrible way to go to work:” what 70 million readers’ comments on the Guardian revealed about hostility to women and minorities online**. Feminist Media Studies, 18(4), 592–608. https://doi.org/10.1080/14680777.2018.1447334
+
+Ging, D., & Siapera, E. (2018). **Special issue on online misogyny**. Feminist Media Studies, 18(4), 515–524. https://doi.org/10.1080/14680777.2018.1447345 (Intro to Special Issue on Online Misogyny)
+
 Jeong, S. (2018[2015)]. **The Internet of Garbage**. Forbes/The Verge, https://www.theverge.com/2018/8/28/17777330/internet-of-garbage-book-sarah-jeong-online-harassment
 
 Henry, N., & Powell, A. (2016). **Technology-Facilitated Sexual Violence**. Trauma, Violence, & Abuse. https://doi.org/10.1177/1524838016650189
@@ -50,6 +58,10 @@ Jane, E. A. (2018). Systemic misogyny exposed: Translating Rapeglish from the Ma
 Jane, E. A. (2015). Flaming? What flaming? The pitfalls and potentials of researching online hostility. Ethics and Information Technology, 17(1), 65–87. https://doi.org/10.1007/s10676-015-9362-0
 
 Jane, E. A. (2014). **“Your a Ugly, Whorish, Slut”** Feminist Media Studies, 14(4), 531–546. https://doi.org/10.1080/14680777.2012.741073
+
+Marwick, A. E., & Caplan, R. (2018). **Drinking male tears: language, the manosphere, and networked harassment**. Feminist Media Studies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568
+
+Massanari, A. L., & Chess, S. (2018). Attack of the 50-foot social justice warrior: the discursive construction of SJW memes as the monstrous feminine. Feminist Media Studies, 18(4), 525–542. https://doi.org/10.1080/14680777.2018.1447333
 
 Matias, N. J., & et al. (2016). High Impact Questions and Opportunities for Online Harassment Research and Action. Cambridge, MA. https://civic.mit.edu/sites/civic.mit.edu/files/OnlineHarassmentWorkshopReport-08.2016.pdf
 
@@ -67,4 +79,11 @@ Shepherd, T., Harvey, A., Jordan, T., Srauy, S., & Miltner, K. (2015). **Histori
 
 Silva, L., Mondal, M., Correa, D., Benevenuto, F., & Weber, I. (2016). **Analyzing the Targets of Hate in Online Social Media**. AAAI ICWSM. https://arxiv.org/abs/1603.07709
 
+Sundén, J., & Paasonen, S. (2018). Shameless hags and tolerance whores: feminist resistance and the affective circuits of online hate. Feminist Media Studies, 18(4), 643–656. https://doi.org/10.1080/14680777.2018.1447427
+
 Wulczyn, E., Thain, N., & Dixon, L. (2016). **Ex Machina: Personal Attacks Seen at Scale**. International World Wide Web Conference Committee. https://doi.org/10.1145/3038912.3052591
+
+
+
+
+
