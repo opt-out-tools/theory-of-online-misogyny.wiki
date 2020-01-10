@@ -83,6 +83,7 @@ Sundén, J., & Paasonen, S. (2018). Shameless hags and tolerance whores: feminis
 
 Wulczyn, E., Thain, N., & Dixon, L. (2016). **Ex Machina: Personal Attacks Seen at Scale**. International World Wide Web Conference Committee. https://doi.org/10.1145/3038912.3052591
 
+Barker K & Jurasz O (2019) **Online Misogyny as a Hate Crime: A Challenge for Legal Regulation?** 1st ed. London: Routledge. https://www.routledge.com/Online-Misogyny-as-Hate-Crime-A-Challenge-for-Legal-Regulation/Barker-Jurasz/p/book/9781138590373
 
 
 
