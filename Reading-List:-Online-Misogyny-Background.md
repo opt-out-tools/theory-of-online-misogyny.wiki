@@ -85,6 +85,6 @@ Wulczyn, E., Thain, N., & Dixon, L. (2016). **Ex Machina: Personal Attacks Seen 
 
 Barker K & Jurasz O (2019) **Online Misogyny as a Hate Crime: A Challenge for Legal Regulation?** 1st ed. London: Routledge. https://www.routledge.com/Online-Misogyny-as-Hate-Crime-A-Challenge-for-Legal-Regulation/Barker-Jurasz/p/book/9781138590373
 
-## Book and articles on digital feminist activism
+## Books and articles on digital feminist activism
 
-Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture ** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
+Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
