@@ -88,3 +88,6 @@ Barker K & Jurasz O (2019) **Online Misogyny as a Hate Crime: A Challenge for Le
 ## Books and articles on digital feminist activism
 
 Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
+
+Baer, H (2016) **Redoing feminism: digital activism, body politics, and**
+**neoliberalism**, Feminist Media Studies, 16:1, 17-34, DOI: 10.1080/14680777.2015.1093070
