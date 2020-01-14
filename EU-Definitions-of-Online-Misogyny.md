@@ -96,9 +96,96 @@ More granular definitions from the same mapping study in the following section.
 
 ## Council of Europe, CyberCrime Convention Committee
 
-Source:  
+Sources:  
 [Mapping study on cyberviolence, 2018](https://rm.coe.int/t-cy-2017-10-cbg-study/16808b72da)
+[European Parliament, 2018. Study for the FEMM committee: Cyber violence and hate speech online against women](http://www.europarl.europa.eu/RegData/etudes/STUD/2018/604979/IPOL_STU(2018)604979_EN.pdf)
 
-[WORK IN PROGRESS]
+### Types of Cyberviolence
+The mapping study describes a typology of different forms of cyberviolence. Some of the mentioned types are then defined in some more detail, others are not. For the purpose of comparing and assessing existing definitions of online harassment, the typology is of interest in its own right because it describes what forms of violence the Council of Europe CyberCrime Convention Committee considers and contributes towards fleshing out their definition of cyberviolence (see above).
 
+#### ICT-related violations of privacy
+- Computer intrusions
+- Taking, sharing, manipulation of data or images, incl. intimate data
+- Sextortion
+- Stalking
+- Doxing
+- Identity theft
+- Impersonation
+- Etc.
+#### ICT-related hate crime 
+Against groups based on 
+- race 
+- ethnicity 
+- religion
+- sex
+- sexual orientation
+- disability 
+- Etc.
+#### Cyberharassment
+- Defamation and other damage to reputation
+- Cyberbullying
+- Threats of violence, incl. sexual violence
+- Coercion
+- Insults or threats
+- Incitement to violence
+- Revenge porn
+- Incitement to suicide or self-harm
+- Etc.
+#### ICT-related direct threats of or physical violence
+- Murder
+- Kidnapping
+- Sexual violence 
+- Rape
+- Torture
+- Extortion
+- Blackmail 
+- Swatting
+- Incitement to violence
+- Transmissions that themselves cause injuries 
+- Attacks on critical infrastructure, cars or medical devices
+- Etc.
+#### Cybercrime
+- Illegal access
+- Illegal interception
+- Data interference
+- System interference
+- Computer-related forgery
+- Computer-related fraud
+- Child pornography
+#### Online sexual exploitation and sexual abuse of children
+- Sexual abuse
+- Child prostitution
+- Child pornography
+- Corruption of children
+- Solicitation of children for sexual purposes
+- Sexual abuse via livestreaming
+- Etc.
+
+Read pp. 5-14 of the [mapping study](https://rm.coe.int/t-cy-2017-10-cbg-study/16808b72da) for the full descriptions. The following are only short excerpts that contribute to defining the forms of cyberviolence most immediately relevant to Opt Out. Also see the full descriptions for references to research that contains definitions. 
+
+### Cyberharassment
+
+"involves  a  persistent  and repeated  course  of  conduct  targeted  at  a  specific  person  that  is  designed  to  and  that  causes severe emotional distress and often the fear of physical harm."
+
+"Cyberharassment is often targeted at women and girls and termed 'cyber violence against women and girls' (CVAWG or Cyber VAWG) involving:
+- Unwanted sexually explicit emails or other messages;
+- Offensive advances in social media and other platforms;
+- Threat of physical or sexual violence;
+- Hate speech  meaning  language  that  denigrates,  insults,  threatens  or  targets  an individual based on her identity (gender) and/or other traits (such as sexual orientation or disability).
+
+Cyberharrassment thus involves a range of conduct, including for example 'cyberbullying' and 'revenge porn'."
+
+### Cyberbullying
+
+"Cyberbullyingis  a  form  of  cyberharassment  that  tends  to  be  associated  with  victims  who  are children, often of high school age, while phenomena such as cyberstalking, sextortion or 'revenge porn' are more likely to be associated with adults or young adults."
+
+Criteria that characterise cyberbullying:
+- Intent to hurt
+- Imbalance in power
+- Recurrent behaviour and ongoing abuse
+- Non-consensual distribution of intimate images
+
+### Revenge porn
+
+"'Revenge porn' is a term in popular discourse that centres on the sexually explicit portrayal of one or more persons that is distributed without the subject’s consent. The phenomenon predominantly involves a  partner in an  intimate  relationship  disseminating  the  material  in  order  to  humiliate  or intimidate the victim."
 
