@@ -10,8 +10,6 @@ Dragiewicz, M., Burgess, J., Matamoros-Fernández, A., Salter, M., Suzor, N. P.,
 
 Duggan, M.(2017). **Online Harassment**. Pew Research Center. https://www.pewresearch.org/internet/2017/07/11/online-harassment-2017/
 
-Easter, B. (2018). **“Feminist_brevity_in_light_of_masculine_long-windedness:” code, space, and online misogyny**. Feminist Media Studies, 18(4), 675–685. https://doi.org/10.1080/14680777.2018.1447335
-
 European Union Agency for Fundamental Rights. (2014). **Violence against women: An EU-wide survey**. Publications Office of the European Union,. Vienna: European Union Agency for Fundamental Rights. https://fra.europa.eu/sites/default/files/fra_uploads/fra-2014-vaw-survey-main-results-apr14_en.pdf
 
 National Centre for Cyberstalking Research. (2011). **Cyberstalking in the United Kingdom**. Luton. http://uobrep.openrepository.com/uobrep/handle/10547/270578
@@ -30,6 +28,8 @@ Barlow, C., & Awan, I. (2016). “You Need to Be Sorted Out With a Knife”: The
 Citron, D. K. (2014). **Hate Crimes in Cyberspace**. Cambridge, MA: Harvard University Press. https://www.hup.harvard.edu/catalog.php?isbn=9780674659902
 
 Croeser, S. (2016). **Thinking Beyond ‘Free Speech’ in Responding to Online Harassment**. Ada: A Journal of Gender, New Media, and Technology, (10). https://doi.org/10.7264/N35Q4TC4
+
+Easter, B. (2018). **“Feminist_brevity_in_light_of_masculine_long-windedness:” code, space, and online misogyny**. Feminist Media Studies, 18(4), 675–685. https://doi.org/10.1080/14680777.2018.1447335
 
 Eckert, S. (2017). Fighting for recognition: Online abuse of women bloggers in Germany, Switzerland, the United Kingdom, and the United States. New Media & Society. https://doi.org/10.1177/1461444816688457
 
