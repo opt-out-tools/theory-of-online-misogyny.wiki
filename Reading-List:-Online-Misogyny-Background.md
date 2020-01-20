@@ -1,4 +1,4 @@
-An list of resources that provide a general background to online misogyny.
+A list of resources that provide a general background on online misogyny.
 
 
 
@@ -43,6 +43,8 @@ Gardiner, B. (2018). **“It’s a terrible way to go to work:” what 70 millio
 
 Ging, D., & Siapera, E. (2018). **Special issue on online misogyny**. Feminist Media Studies, 18(4), 515–524. https://doi.org/10.1080/14680777.2018.1447345 (Intro to Special Issue on Online Misogyny)
 
+Herring, S. C. (1999). The Rhetorical Dynamics of Gender Harassment On-Line. The Information Society, 15(3), 151–167. https://doi.org/10.1080/019722499128466
+
 Jeong, S. (2018[2015)]. **The Internet of Garbage**. Forbes/The Verge, https://www.theverge.com/2018/8/28/17777330/internet-of-garbage-book-sarah-jeong-online-harassment
 
 Henry, N., & Powell, A. (2016). **Technology-Facilitated Sexual Violence**. Trauma, Violence, & Abuse. https://doi.org/10.1177/1524838016650189
@@ -61,9 +63,9 @@ Jane, E. A. (2014). **“Your a Ugly, Whorish, Slut”** Feminist Media Studies,
 
 Marwick, A. E., & Caplan, R. (2018). **Drinking male tears: language, the manosphere, and networked harassment**. Feminist Media Studies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568
 
-Massanari, A. L., & Chess, S. (2018). Attack of the 50-foot social justice warrior: the discursive construction of SJW memes as the monstrous feminine. Feminist Media Studies, 18(4), 525–542. https://doi.org/10.1080/14680777.2018.1447333
+Massanari, A. L., & Chess, S. (2018). **Attack of the 50-foot social justice warrior: the discursive construction of SJW memes as the monstrous feminine**. Feminist Media Studies, 18(4), 525–542. https://doi.org/10.1080/14680777.2018.1447333
 
-Matias, N. J., & et al. (2016). High Impact Questions and Opportunities for Online Harassment Research and Action. Cambridge, MA. https://civic.mit.edu/sites/civic.mit.edu/files/OnlineHarassmentWorkshopReport-08.2016.pdf
+Matias, N. J., & et al. (2016). **High Impact Questions and Opportunities for Online Harassment Research and Action**. Cambridge, MA. https://civic.mit.edu/sites/civic.mit.edu/files/OnlineHarassmentWorkshopReport-08.2016.pdf
 
 Penny, L. (2013). **Cybersexism: Sex, Gender and Power on the Internet**. Bloomsbury, https://www.bloomsbury.com/uk/cybersexism-9781408853207/
 
@@ -87,7 +89,11 @@ Barker K & Jurasz O (2019) **Online Misogyny as a Hate Crime: A Challenge for Le
 
 ## Books and articles on digital feminist activism
 
-Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
+Baer, H (2016) **Redoing feminism: digital activism, body politics, and neoliberalism**, Feminist Media Studies, 16:1, 17-34, DOI: 10.1080/14680777.2015.1093070
 
-Baer, H (2016) **Redoing feminism: digital activism, body politics, and**
-**neoliberalism**, Feminist Media Studies, 16:1, 17-34, DOI: 10.1080/14680777.2015.1093070
+Jane, E. A. (2016). **Online misogyny and feminist digilantism**. Continuum, 4312(August), 1–14. https://doi.org/10.1080/10304312.2016.1166560
+
+Kee, J. S. (2017). **Imagine a Feminist Internet**. Development, 60(1–2), 83–89. https://doi.org/10.1057/s41301-017-0137-2
+
+
+Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
