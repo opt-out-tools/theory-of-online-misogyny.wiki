@@ -69,6 +69,8 @@ Rogers, R. (2015). **Digital methods for web research**. In Emerging Trends in t
 
 Shah, N. (2017). **The State of the Internets: Notes for a New Historiography of Technosociality**. In G. Goggin & M. McLelland (Eds.), The Routledge Companion to Global Internet Histories (pp. 49–60). Routledge. https://doi.org/10.4324/9781315748962
 
+Silva, L., Mondal, M., Correa, D., Benevenuto, F., & Weber, I. (2016). **Analyzing the Targets of Hate in Online Social Media**. AAAI ICWSM, (June). https://arxiv.org/abs/1603.07709
+
 Smith, R. J. (2014). **Big data?: qualitative approaches to digital research**. In Big data? Qualitative approaches to digital research (pp. 181–204). https://doi.org/10.5860/choice.190630
 
 St. Pierre, E. a. (2013). **The Appearance of Data**. Cultural Studies ↔ Critical Methodologies, 13(4), 223–227. https://doi.org/10.1177/1532708613487862
@@ -90,6 +92,8 @@ Luka, M. E., & Millette, M. (2018). **(Re)framing Big Data: Activating Situated 
 O ’Connell, A. (2016). **My Entire Life is Online: Informed Consent, Big Data, and Decolonial Knowledge**. Intersectionalities: A Global Journal of Social Work Analysis, Research, Polity, and Practice, 5(1), 68–93.
 
 Richterich, A. (2018). **Tracing controversies in hacker communities: ethical considerations for internet research**. Information, Communication & Society, 0(0), 1–18. https://doi.org/10.1080/1369118X.2018.1486867
+
+Suchman, L. (2002). **Located accountabilities in technology production**. Scandinavian Journal of Information Systems, 14(2), 91–105. https://aisel.aisnet.org/cgi/viewcontent.cgi?article=1082&context=sjis
 
 Williams, M. L., Burnap, P., & Sloan, L. (2017). **Towards an Ethical Framework for Publishing Twitter Data in Social Research: Taking into Account Users’ Views, Online Context and Algorithmic Estimation**. Sociology, 51(6), 1149–1168. https://doi.org/10.1177/0038038517708140
 
