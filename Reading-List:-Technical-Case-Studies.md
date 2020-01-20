@@ -34,5 +34,7 @@ Waseem, Z., & Hovy, D. (2016). **Hateful Symbols or Hateful People? Predictive F
 
 Waseem, Z. (2016). **Are You a Racist or Am I Seeing Things? Annotator Influence on Hate Speech Detection on Twitter**. https://www.aclweb.org/anthology/W16-5618.pdf
 
+Wulczyn, E., Thain, N., & Dixon, L. (2016). **Ex Machina: Personal Attacks Seen at Scale**, 1–9. https://doi.org/10.1145/3038912.3052591
+
 Xiang, G., Fan, B., Wang, L., Hong, J., & Rose, C. (2012). **Detecting offensive tweets via topical feature discovery over a large scale twitter corpus**. ACM International Conference Proceeding Series, 1980–1984. https://doi.org/10.1145/2396761.2398556
 
