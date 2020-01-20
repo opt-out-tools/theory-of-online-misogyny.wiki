@@ -1,7 +1,3 @@
-A list of resources that provide a general background on online misogyny.
-
-
-
 ## Recent reports on online harassment
 
 Amnesty International (2018). **#ToxicTwitter: Violence and Abuse Against Women Online**. https://www.amnestyusa.org/wp-content/uploads/2018/03/Toxic-Twitter.pdf
@@ -31,17 +27,19 @@ Croeser, S. (2016). **Thinking Beyond ‘Free Speech’ in Responding to Online 
 
 Easter, B. (2018). **“Feminist_brevity_in_light_of_masculine_long-windedness:” code, space, and online misogyny**. Feminist Media Studies, 18(4), 675–685. https://doi.org/10.1080/14680777.2018.1447335
 
-Eckert, S. (2017). Fighting for recognition: Online abuse of women bloggers in Germany, Switzerland, the United Kingdom, and the United States. New Media & Society. https://doi.org/10.1177/1461444816688457
+Eckert, S. (2017). **Fighting for recognition: Online abuse of women bloggers in Germany, Switzerland, the United Kingdom, and the United States**. New Media & Society. https://doi.org/10.1177/1461444816688457
 
 Eikren, E., & Ingram-Waters Mary. (2016). **Dismantling ‘You Get What You Deserve’: Towards a Feminist Sociology of Revenge Porn**. Ada: A Journal of Gender, New Media, and Technology, (10). https://doi.org/10.7264/N3JW8C5Q
 
-Faris, R., & Joo, D. (2016). Understanding Harmful Speech Online (Vol. 2016–21). Cambridge, MA. https://bit.ly/2Q7e9f4
+Faris, R., & Joo, D. (2016). **Understanding Harmful Speech Online** (Vol. 2016–21). Cambridge, MA. https://bit.ly/2Q7e9f4
 
 Fox, J., Cruz, C., Lee, J. Y., & Hall, D. (2015). **Perpetuating online sexism offline: Anonymity, interactivity, and the effects of sexist hashtags on social media**. Computers in Human Behavior, 52, 436–442. https://doi.org/10.1016/j.chb.2015.06.024
 
 Gardiner, B. (2018). **“It’s a terrible way to go to work:” what 70 million readers’ comments on the Guardian revealed about hostility to women and minorities online**. Feminist Media Studies, 18(4), 592–608. https://doi.org/10.1080/14680777.2018.1447334
 
 Ging, D., & Siapera, E. (2018). **Special issue on online misogyny**. Feminist Media Studies, 18(4), 515–524. https://doi.org/10.1080/14680777.2018.1447345 (Intro to Special Issue on Online Misogyny)
+
+Henry, N., & Powell, A. (2016). **Technology-Facilitated Sexual Violence**. Trauma, Violence, & Abuse. https://doi.org/10.1177/1524838016650189
 
 Herring, S. C. (1999). The Rhetorical Dynamics of Gender Harassment On-Line. The Information Society, 15(3), 151–167. https://doi.org/10.1080/019722499128466
 
@@ -94,6 +92,5 @@ Baer, H (2016) **Redoing feminism: digital activism, body politics, and neoliber
 Jane, E. A. (2016). **Online misogyny and feminist digilantism**. Continuum, 4312(August), 1–14. https://doi.org/10.1080/10304312.2016.1166560
 
 Kee, J. S. (2017). **Imagine a Feminist Internet**. Development, 60(1–2), 83–89. https://doi.org/10.1057/s41301-017-0137-2
-
 
 Mendez K., Ringrose J., & Keller J. (2019) **Digital Feminist Activism: Girls and Women Fight Back Against Rape Culture** 1st ed. Oxford: Oxford University Press. https://www.oxfordscholarship.com/view/10.1093/oso/9780190697846.001.0001/oso-9780190697846
