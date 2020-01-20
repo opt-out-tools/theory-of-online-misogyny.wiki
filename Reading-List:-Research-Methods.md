@@ -14,6 +14,8 @@ Farrell, T., Fernandez, M., Novotny, J., & Alani, H. (2019). Exploring misogyny 
 
 Gunaratnam, Y., & Hamilton, C. (2017). **Introduction: the Wherewithal of Feminist Methods**. Feminist Review, 115(1), 1–12. https://doi.org/10.1057/s41305-017-0023-5
 
+Jackson, S. J., & Banaszczyk, S. (2016). **Digital Standpoints: Debating Gendered Violence and Racial Exclusions in the Feminist Counterpublic**. Journal of Communication Inquiry, 40(4), 391–407. https://doi.org/10.1177/0196859916667731
+
 Leurs, K. (2017). **Feminist data studies: Using digital methods for ethical, reflexive and situated socio-cultural research**. Feminist Review, 115(1), 1–15. https://doi.org/10.1057/S41305-017-0043-1
 
 Linabary, J. R. & Hamel, S. A. (2017). **Feminist Online Interviewing: Engaging Issues of Power, Resistance and Reflexivity in Practice**. Feminist Review, 115(1), 97–113. https://doi.org/10.1057/s41305-017-0041-3
@@ -38,6 +40,8 @@ Brooker, P., Barnett, J., & Cribbin, T. (2016). **Doing social media analytics**
 Burbules, N. C. (2009). **Privacy and New Technologies: The Limits of Traditional Research Ethics**. In D. M. Mertens & P. E. Ginsberg (Eds.), The Handbook of Social Research Ethics (pp. 537–550). Thousand Oaks: SAGE Publications.
 
 Coleman, G. E. (2010). **Ethnographic Approaches to Digital Media**. Annual Review of Anthropology, 39(1), 487–505. https://doi.org/10.1146/annurev.anthro.012809.104945
+
+Crawford, K. (2009). **Following you: Disciplines of listening in social media**. Continuum, 23(4), 525–535. https://doi.org/10.1080/10304310903003270
 
 Davis, J. L., & Love, T. P. (2018). **Generalizing from social media data: a formal theory approach**. Information, Communication & Society, 0(0), 1–11. https://doi.org/10.1080/1369118X.2018.1555610
 
@@ -75,7 +79,7 @@ Wills, T. (2016). **Social media as a research environment**. Communication, Res
 
 
 
-## Research Ethics
+## Research Ethics & Knowledge Production
 
 Association of Internet Research (2019). **Internet Research: Ethical Guidelines 3.0**. AoIR https://aoir.org/ethics/
 
