@@ -3,3 +3,8 @@
 - [Fix the Glitch](https://fixtheglitch.org/what-is-online-abuse/)
 - [I Heart Mob](https://iheartmob.org/pages/faqs#online-harassment)
 - Just interesting page [Demos](https://demos.co.uk/research-area/casm/)
+- [Perspective API](https://support.perspectiveapi.com/s/article/Models)
+- [Troll Report](https://decoders.amnesty.org/projects/troll-patrol/findings)
+- [Factmata](https://factmata.com/)
+- [Sentropy](https://www.sentropy.com/)
+- [Block Party](https://www.blockpartyapp.com/)
