@@ -37,3 +37,12 @@ Any speech that trivialises, glorifies or incites violence against women is hate
 
 Further useful defintions of ICT and GBV can be found [here](https://www.takebackthetech.net/know-more)
 
+## Fix the Glitch
+Takes definitions from womens media center
+
+## Fawcett Society
+
+## Amnesty International - Troll Patrol
+
+**Abusive**: go against twitters community guidelines
+**Problematic**: inflict harm on target
