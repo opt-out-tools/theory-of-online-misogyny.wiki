@@ -1,1 +1,0 @@
-Work on the topic of sociolinguistics in many different sfields
