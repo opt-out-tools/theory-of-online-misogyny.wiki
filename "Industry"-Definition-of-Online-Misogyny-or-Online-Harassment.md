@@ -2,7 +2,6 @@ Online misogyny has many different names. As there is no stable definitions of t
 
 - [I Heart Mob](I-Heart-Mob)
 - [Perspective](Perspective)
-- [Troll Report](https://decoders.amnesty.org/projects/troll-patrol/findings)
 - [Factmata](https://factmata.com/)
 - [Sentropy](https://www.sentropy.com/)
 - [Block Party](https://www.blockpartyapp.com/)
