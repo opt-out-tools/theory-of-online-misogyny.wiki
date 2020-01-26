@@ -25,3 +25,15 @@ Name-calling is common online. Gendered harassment, however, involves the use of
 Hate speech has no uniform legal definition. Online, this means that every social media platform has its own unique definition. As a baseline, however, hate speech is language or imagery that denigrates, insults, threatens, or targets and individual or groups of people on the basis of their identity – gender, based on race, color, religion, national origin, sexual orientation, disability, or other traits. There is no hate speech exception to the First Amendment. Hate speech usually has specific, discriminatory harms rooted in history and usually employs words, action and the use of images meant to deliberately shame, annoy, scare, embarrass, humiliate, denigrate, or threaten another person. Most legal definitions of harassment take into consideration the intent of the harasser. This, however, fails to translate usefully in the case of cyberharassment, the use of the Internet, electronic and mobile applications for these purposes. In the case of technology enabled harassment and abuse, intent can be difficult to prove and diffuse. For example, most laws do not currently consider third party communications to be harassing. So, whereas the law understands sending someone a threatening message for the purposes of extortion, it does not understand the non-consensual sharing of sexual images to someone other than the subject of the photograph to be illegal or hateful.
 
 They seem to use harassment as a general term and then try and specify different tactics used by harassers.
+
+## Take Back the Tech
+"It's a global, collaborative campaign project that highlights the problem of tech-related violence against women, together with research and solutions from different parts of the world"
+
+They define hatespeech as:
+
+Hate speech includes written, spoken or visual discrimination, harassment, threats or violence against a person or group on the basis of their gender, disability, sexual orientation, race, etc.
+
+Any speech that trivialises, glorifies or incites violence against women is hate speech, just as speech that trivialises the Holocaust is anti-semitic and speech that glorifies attacks on people because of their race is racist.
+
+Further useful defintions of ICT and GBV can be found [here](https://www.takebackthetech.net/know-more)
+
