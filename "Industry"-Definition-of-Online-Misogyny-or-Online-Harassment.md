@@ -1,9 +1,6 @@
-Online misogyny or harassment has many different names. As there is no stable definitions of these forms of online violence across academic literature, civil society and at an national and international levels, it is of interest to look at how technologies and tech companies are defining these forms of online violence to build their products.
+Online misogyny has many different names. As there is no stable definitions of this forms of online violence across academic literature, civil society and at an national and international levels, it is of interest to look at how technologies and tech companies are defining these forms of online violence to build their products.
 
-- [Womens Media Center](http://www.womensmediacenter.com)
-- [Take back the Tech](https://www.takebackthetech.net/know-more/hate-speech)
-- [Fix the Glitch](https://fixtheglitch.org/what-is-online-abuse/)
-- [I Heart Mob](https://iheartmob.org/pages/faqs#online-harassment)
+- [I Heart Mob](I-Heart-Mob)
 - Just interesting page [Demos](https://demos.co.uk/research-area/casm/)
 - [Perspective API](https://support.perspectiveapi.com/s/article/Models)
 - [Troll Report](https://decoders.amnesty.org/projects/troll-patrol/findings)
@@ -11,21 +8,12 @@ Online misogyny or harassment has many different names. As there is no stable de
 - [Sentropy](https://www.sentropy.com/)
 - [Block Party](https://www.blockpartyapp.com/)
 
-
-
-## Womens Media Center
-The WMC is a media site for women and about womens issues. They carry out research, make reports and write features from "progressive women's perspectives on both headline stories and events and trends ignored or misrepresented in the mainstream media". They also have a radio show called WMC live.
-
-There Speech Project is focused raising public and media awareness on online harassment. In this area they make two distinctions on their website between misogyny and online harassment but the articles are **often duplicated** across the sections.
-
-Their best resource is probably the abuse wheel and their page titled [Online Abuse 101](http://www.womensmediacenter.com/speech-project/online-abuse-101)
-<p align="center"> <img  src="https://iheartmob.org/assets/wheel-d5217614c7119e91f1a6e00fa03d99109640c77a6aeb3870062c6b21b63280e6.png"> </p>
+## [I Heart Mob](https://iheartmob.org/pages/faqs#online-harassment)
+HeartMob is a platform that provides real-time support to individuals experiencing online harassment and empowers bystanders to act.
 
 Here they define:
-**Gender-based Slurs and Harassment**
-Name-calling is common online. Gendered harassment, however, involves the use of words, insults, profanity and, often, images to communicate hostility towards girls and women because they are women. Typically, harassers resort to words such as “bitch,” “slut,” “whore,” or “cunt” and include commentary on women’s physical appearances.
+**What is exactly is online harassment?**
 
-**Hate Speech**
-Hate speech has no uniform legal definition. Online, this means that every social media platform has its own unique definition. As a baseline, however, hate speech is language or imagery that denigrates, insults, threatens, or targets and individual or groups of people on the basis of their identity – gender, based on race, color, religion, national origin, sexual orientation, disability, or other traits. There is no hate speech exception to the First Amendment. Hate speech usually has specific, discriminatory harms rooted in history and usually employs words, action and the use of images meant to deliberately shame, annoy, scare, embarrass, humiliate, denigrate, or threaten another person. Most legal definitions of harassment take into consideration the intent of the harasser. This, however, fails to translate usefully in the case of cyberharassment, the use of the Internet, electronic and mobile applications for these purposes. In the case of technology enabled harassment and abuse, intent can be difficult to prove and diffuse. For example, most laws do not currently consider third party communications to be harassing. So, whereas the law understands sending someone a threatening message for the purposes of extortion, it does not understand the non-consensual sharing of sexual images to someone other than the subject of the photograph to be illegal or hateful.
+Online harassment includes a wide range of targeted behaviors including: threats, continued hateful messages, doxxing, DDoS attacks, swatting, defamation, and more. Online harassment can target (or come from) a group or individual and often has the expressed purpose of having the individual or group leave the internet, take down their content, or to dissuade them from publically having a point of view.
 
-They seem to use harassment as a general term and then try and specify different tactics used by harassers.
+While there is space for debate and discussion online (as well as conflicting ideas!), what separates online harassment from healthy discourse is the focus on harm: including publishing personal information, sending threats with the intention to scare or harm, using discriminatory language against an individual, and even directly promoting harm against a person or organization. We believe in a free internet where individuals feel safe to connect and speak freely, regardless of their religion, identity, or political ideology.
