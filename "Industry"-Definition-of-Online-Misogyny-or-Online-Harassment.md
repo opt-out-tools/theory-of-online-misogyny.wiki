@@ -157,5 +157,7 @@ Sexually explicit language that goes into graphic detail beyond mere reference t
 
 Read:
 
+- [Online abuse: fight back]https://www.theguardian.com/technology/2016/apr/13/online-abuse-how-women-are-fighting-back
+- [Tech urged to fight back](https://www.theguardian.com/technology/2016/apr/11/facebook-twitter-google-urged-to-step-up-online-abuse-fightback)
 - [Twitter Easy to be a Jerk](https://www.wired.com/story/twitter-kayvon-beykpour-ces-2020/)
 - [Instagram](https://www.wired.com/2017/08/instagram-kevin-systrom-wants-to-clean-up-the-internet/)
