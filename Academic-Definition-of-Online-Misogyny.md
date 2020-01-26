@@ -6,9 +6,9 @@ The difficulty in defining online misogyny and sexism stems from how undefined m
 
 A useful distinction between misogyny and sexism has been summarised by Kate Mann in Down Girl: The logic of Misogyny (2017): 
 
-'Misogyny should be understood as the "law enforcement" branch of a patriarchal order, which has the overall function of policing and enforcing its governing norms and expectations.' 
+'**Misogyny** should be understood as the "law enforcement" branch of a patriarchal order, which has the overall function of policing and enforcing its governing norms and expectations.' 
 
-'Sexism should be understood primarily as the "justification" brand of a patriarchal order, which consists in ideology that has the overall function of rationalizing and justifying patriarchal social relations.'
+'**Sexism** should be understood primarily as the "justification" brand of a patriarchal order, which consists in ideology that has the overall function of rationalizing and justifying patriarchal social relations.'
 
 Debbie Ging argues that the 'concept of misogyny... almost always entails some form of harm; either directly in the form of psychological, professional, reputational, or, in some cases, physical harm; or indirectly, in the sense that it makes the internet a less equal, less safe, or less inclusive space for women and girls' (p.516, Ging, 2018)
 
