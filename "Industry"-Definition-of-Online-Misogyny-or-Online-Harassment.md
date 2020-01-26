@@ -19,4 +19,4 @@ The WMC is a media site for women and about womens issues. They carry out resear
 There Speech Project is focused raising public and media awareness on online harassment. In this area they make two distinctions on their website between misogyny and online harassment but the articles are *often duplicated* across the sections.
 
 Their best resource is probably the abuse wheel and there page titled [Online Abuse 101](http://www.womensmediacenter.com/speech-project/online-abuse-101)
-<p align="center"> <img width="250" height="250" src="https://iheartmob.org/assets/wheel-d5217614c7119e91f1a6e00fa03d99109640c77a6aeb3870062c6b21b63280e6.png"> </p>
+<p align="center"> <img  src="https://iheartmob.org/assets/wheel-d5217614c7119e91f1a6e00fa03d99109640c77a6aeb3870062c6b21b63280e6.png"> </p>
