@@ -24,43 +24,24 @@ They define toxic as:
 This model was trained by asking people to rate internet comments on a scale from "Very toxic" to "Very healthy" contribution. Toxic is defined as... "a rude, disrespectful, or unreasonable comment that is likely to make you leave a discussion."
 
 ## [Factmata](https://factmata.com/)
-They make intelligence reports, moderation and have an API.
+They make intelligence reports, moderation and have an API. Their intelligence reports are aimed at helping companies understand/engage their target demographic. Moderation is for brand safety, making sure ads don't appear on websites companies don't want. And their final tool is an API that scores any online content.
 
+Their API:
 
-There API:
+**Hate speech**: Speech that attacks a group on the basis of attributes such as religion, disability or gender.
 
-**Hate speech**
+**Sexism**: Derogatory or offensive language against any particular gender.
 
-Speech that attacks a group on the basis of attributes such as religion, disability or gender.
+**Political bias**: An extremely biased, one-sided point of view on a political topic.
 
-**Sexism**
+**Clickbait**: Sensationalist headlines to attract attention - usually to mislead.
 
-Derogatory or offensive language against any particular gender.
+**Insults**: Scornful or abusive remarks directed towards an individual or entity.
 
-**Political bias**
+**Obscenity**: Use of abusive words and graphic language.
 
-An extremely biased, one-sided point of view on a political topic.
+**Toxicity**: Mild to extreme disrespectful language. Calling names, stereotyping, etc.
 
-**Clickbait**
+**Identity Hate**: Scornful or abusive remarks directed towards a group of people / ethnicity.
 
-Sensationalist headlines to attract attention - usually to mislead.
-
-**Insults**
-
-Scornful or abusive remarks directed towards an individual or entity.
-
-**Obscenity**
-
-Use of abusive words and graphic language.
-
-**Toxicity**
-
-Mild to extreme disrespectful language. Calling names, stereotyping, etc.
-
-**Identity Hate**
-
-Scornful or abusive remarks directed towards a group of people / ethnicity.
-
-**Threats**
-
-Express an intention to inflict damage.
+**Threats**: Express an intention to inflict damage.
