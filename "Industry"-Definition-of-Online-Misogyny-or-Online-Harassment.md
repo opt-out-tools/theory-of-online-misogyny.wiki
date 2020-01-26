@@ -1,8 +1,7 @@
 Online misogyny has many different names. As there is no stable definitions of this forms of online violence across academic literature, civil society and at an national and international levels, it is of interest to look at how technologies and tech companies are defining these forms of online violence to build their products.
 
 - [I Heart Mob](I-Heart-Mob)
-- Just interesting page [Demos](https://demos.co.uk/research-area/casm/)
-- [Perspective API](https://support.perspectiveapi.com/s/article/Models)
+- [Perspective](Perspective)
 - [Troll Report](https://decoders.amnesty.org/projects/troll-patrol/findings)
 - [Factmata](https://factmata.com/)
 - [Sentropy](https://www.sentropy.com/)
@@ -18,3 +17,9 @@ Here they define:
 Online harassment includes a wide range of targeted behaviors including: threats, continued hateful messages, doxxing, DDoS attacks, swatting, defamation, and more. Online harassment can target (or come from) a group or individual and often has the expressed purpose of having the individual or group leave the internet, take down their content, or to dissuade them from publically having a point of view.
 
 While there is space for debate and discussion online (as well as conflicting ideas!), what separates online harassment from healthy discourse is the focus on harm: including publishing personal information, sending threats with the intention to scare or harm, using discriminatory language against an individual, and even directly promoting harm against a person or organization. We believe in a free internet where individuals feel safe to connect and speak freely, regardless of their religion, identity, or political ideology.
+
+## [Perspective](https://support.perspectiveapi.com/s/article/Models)
+
+They define toxic as:
+
+This model was trained by asking people to rate internet comments on a scale from "Very toxic" to "Very healthy" contribution. Toxic is defined as... "a rude, disrespectful, or unreasonable comment that is likely to make you leave a discussion."
