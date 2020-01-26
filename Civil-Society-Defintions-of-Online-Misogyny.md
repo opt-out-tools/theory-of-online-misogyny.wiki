@@ -16,9 +16,11 @@ Their best resource is probably the abuse wheel and their page titled [Online Ab
 Here they define
 
 **Gender-based Slurs and Harassment**
+
 Name-calling is common online. Gendered harassment, however, involves the use of words, insults, profanity and, often, images to communicate hostility towards girls and women because they are women. Typically, harassers resort to words such as “bitch,” “slut,” “whore,” or “cunt” and include commentary on women’s physical appearances.
 
 **Hate Speech**
+
 Hate speech has no uniform legal definition. Online, this means that every social media platform has its own unique definition. As a baseline, however, hate speech is language or imagery that denigrates, insults, threatens, or targets and individual or groups of people on the basis of their identity – gender, based on race, color, religion, national origin, sexual orientation, disability, or other traits. There is no hate speech exception to the First Amendment. Hate speech usually has specific, discriminatory harms rooted in history and usually employs words, action and the use of images meant to deliberately shame, annoy, scare, embarrass, humiliate, denigrate, or threaten another person. Most legal definitions of harassment take into consideration the intent of the harasser. This, however, fails to translate usefully in the case of cyberharassment, the use of the Internet, electronic and mobile applications for these purposes. In the case of technology enabled harassment and abuse, intent can be difficult to prove and diffuse. For example, most laws do not currently consider third party communications to be harassing. So, whereas the law understands sending someone a threatening message for the purposes of extortion, it does not understand the non-consensual sharing of sexual images to someone other than the subject of the photograph to be illegal or hateful.
 
 They seem to use harassment as a general term and then try and specify different tactics used by harassers.
