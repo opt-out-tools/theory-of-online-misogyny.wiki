@@ -20,4 +20,4 @@ There Speech Project is focused raising public and media awareness on online har
 
 Their greatest resource is probably the abuse wheel
 
-![Abuse Wheel](http://www.womensmediacenter.com/speech-project/online-abuse-101)
+![Abuse Wheel](https://iheartmob.org/assets/wheel-d5217614c7119e91f1a6e00fa03d99109640c77a6aeb3870062c6b21b63280e6.png)
