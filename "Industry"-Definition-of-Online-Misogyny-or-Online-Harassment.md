@@ -3,8 +3,8 @@ Online misogyny has many different names. As there is no stable definitions of t
 - [I Heart Mob](I-Heart-Mob)
 - [Perspective](Perspective)
 - [Factmata](Factmata)
-- [Sentropy](https://www.sentropy.com/)
-- [Block Party](https://www.blockpartyapp.com/)
+- [Sentropy](Sentropy)
+- [Block Party](Block-Party)
 
 ## [I Heart Mob](https://iheartmob.org/pages/faqs#online-harassment)
 HeartMob is a platform that provides real-time support to individuals experiencing online harassment and empowers bystanders to act.
@@ -45,3 +45,9 @@ Their API:
 **Identity Hate**: Scornful or abusive remarks directed towards a group of people / ethnicity.
 
 **Threats**: Express an intention to inflict damage.
+
+## [Sentropy](https://www.sentropy.com/)
+Have built taxonomies for online harassment and then work with companies like "consulting". No further info about details.
+
+## [Block Party](https://www.blockpartyapp.com)
+Similar to above, no idea what they're up to.
