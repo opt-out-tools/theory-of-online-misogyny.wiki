@@ -57,6 +57,9 @@ Have built taxonomies for online harassment and then work with companies like "c
 ## [Block Party](https://www.blockpartyapp.com)
 Similar to above, no idea what they're up to.
 
+## TrollBusters
+TBC
+
 ## [Twitter Community Guidelines]()
 
 **Abusive behavior**
@@ -93,7 +96,7 @@ It's never OK to encourage violence or attack anyone based on their race, ethnic
 
 Serious threats of harm to public and personal safety aren't allowed. This includes specific threats of physical harm as well as threats of theft, vandalism, and other financial harm. We carefully review reports of threats and consider many things when determining whether a threat is credible. 
 
-## [Facebook ToS](https://www.facebook.com/safety)
+## [Facebook CG](https://www.facebook.com/safety)
 
 **Hate Speech**
 
