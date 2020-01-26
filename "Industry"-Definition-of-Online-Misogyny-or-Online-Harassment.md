@@ -13,4 +13,4 @@ Online misogyny or harassment has many different names. As there is no stable de
 
 
 
-# [WMC](http://www.womensmediacenter.com/speech-project/online-abuse-101)
+## Womens Media Centre
