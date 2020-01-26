@@ -12,7 +12,7 @@ A useful distinction between misogyny and sexism has been summarised by Kate Man
 
 Debbie Ging argues that the 'concept of misogyny... almost always entails some form of harm; either directly in the form of psychological, professional, reputational, or, in some cases, physical harm; or indirectly, in the sense that it makes the internet a less equal, less safe, or less inclusive space for women and girls' (p.516, Ging, 2018)
 
-## **Academic Terminologies of Online Misogyny **
+## Academic Terminologies of Online Misogyny
 
 Unlike legal definitions, academic terminologies of online abuse use more colloquial terms that are reflected in internet usage. For example, scholars who have analyzed the discourse of GamerGate (Jane 2017)(Penny 2015) refer to doxxing, dog-piling, rapeglish. Academic language is more able to keep up with the rapidly evolving nature of internet language.
 
