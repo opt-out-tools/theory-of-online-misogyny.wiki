@@ -13,7 +13,8 @@ There Speech Project is focused raising public and media awareness on online har
 Their best resource is probably the abuse wheel and their page titled [Online Abuse 101](http://www.womensmediacenter.com/speech-project/online-abuse-101)
 <p align="center"> <img  src="https://iheartmob.org/assets/wheel-d5217614c7119e91f1a6e00fa03d99109640c77a6aeb3870062c6b21b63280e6.png"> </p>
 
-Here they define:
+Here they define
+
 **Gender-based Slurs and Harassment**
 Name-calling is common online. Gendered harassment, however, involves the use of words, insults, profanity and, often, images to communicate hostility towards girls and women because they are women. Typically, harassers resort to words such as “bitch,” “slut,” “whore,” or “cunt” and include commentary on women’s physical appearances.
 
