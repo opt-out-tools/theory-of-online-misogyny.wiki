@@ -2,7 +2,7 @@ Online misogyny has many different names. As there is no stable definitions of t
 
 - [I Heart Mob](I-Heart-Mob)
 - [Perspective](Perspective)
-- [Factmata](https://factmata.com/)
+- [Factmata](Factmata)
 - [Sentropy](https://www.sentropy.com/)
 - [Block Party](https://www.blockpartyapp.com/)
 
@@ -22,3 +22,45 @@ While there is space for debate and discussion online (as well as conflicting id
 They define toxic as:
 
 This model was trained by asking people to rate internet comments on a scale from "Very toxic" to "Very healthy" contribution. Toxic is defined as... "a rude, disrespectful, or unreasonable comment that is likely to make you leave a discussion."
+
+## [Factmata](https://factmata.com/)
+They make intelligence reports, moderation and have an API.
+
+
+There API:
+
+**Hate speech**
+
+Speech that attacks a group on the basis of attributes such as religion, disability or gender.
+
+**Sexism**
+
+Derogatory or offensive language against any particular gender.
+
+**Political bias**
+
+An extremely biased, one-sided point of view on a political topic.
+
+**Clickbait**
+
+Sensationalist headlines to attract attention - usually to mislead.
+
+**Insults**
+
+Scornful or abusive remarks directed towards an individual or entity.
+
+**Obscenity**
+
+Use of abusive words and graphic language.
+
+**Toxicity**
+
+Mild to extreme disrespectful language. Calling names, stereotyping, etc.
+
+**Identity Hate**
+
+Scornful or abusive remarks directed towards a group of people / ethnicity.
+
+**Threats**
+
+Express an intention to inflict damage.
