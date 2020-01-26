@@ -12,6 +12,7 @@ Online misogyny has many different names. As there is no stable definitions of t
 HeartMob is a platform that provides real-time support to individuals experiencing online harassment and empowers bystanders to act.
 
 Here they define:
+
 **What is exactly is online harassment?**
 
 Online harassment includes a wide range of targeted behaviors including: threats, continued hateful messages, doxxing, DDoS attacks, swatting, defamation, and more. Online harassment can target (or come from) a group or individual and often has the expressed purpose of having the individual or group leave the internet, take down their content, or to dissuade them from publically having a point of view.
