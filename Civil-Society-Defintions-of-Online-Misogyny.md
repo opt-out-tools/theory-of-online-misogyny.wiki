@@ -1,12 +1,14 @@
-Civic society is probably the best place to look for the most progressive and accurate understanding of online misogyny
+Civil society is probably the best place to look for the most progressive and accurate understanding of online misogyny
 
-- [Womens Media Center](Womens-Media-Center)
+- [Womens Media Center](http://www.womensmediacenter.com/speech-project/online-abuse-101)
 - [Take back the Tech](https://www.takebackthetech.net/know-more/hate-speech)
 - [Fix the Glitch](https://fixtheglitch.org/what-is-online-abuse/)
 - [Fawcett Society](https://www.fawcettsociety.org.uk/)
-- [Troll Patrol](https://decoders.amnesty.org/projects/troll-patrol/findings)
+- [Amnesty International, Troll Patrol](https://decoders.amnesty.org/projects/troll-patrol/findings)
+- [Amnesty International, Toxic Twitter](https://www.amnesty.org/en/latest/research/2018/03/online-violence-against-women-chapter-1/)
+- [Tactical Technology Collective](https://xyz.informationactivism.org/en/online-harassment-of-politically-active-women-overview)
 
-## [Womens Media Center](http://www.womensmediacenter.com)
+## Womens Media Center
 The WMC is a media site for women and about womens issues. They carry out research, make reports and write features from "progressive women's perspectives on both headline stories and events and trends ignored or misrepresented in the mainstream media". They also have a radio show called WMC live.
 
 There Speech Project is focused raising public and media awareness on online harassment. In this area they make two distinctions on their website between misogyny and online harassment but the articles are **often duplicated** across the sections.
@@ -42,7 +44,39 @@ Takes definitions from womens media center
 
 ## Fawcett Society
 
-## Amnesty International - Troll Patrol
+## Amnesty International - Troll Patrol / Toxic Twitter
 
-**Abusive**: go against twitters community guidelines
+**Abusive**: go against twitters community guidelines  
 **Problematic**: inflict harm on target
+
+"Violence and abuse against women on Twitter takes various forms, including direct or indirect threats of physical or sexual violence; abuse targeting one or more aspects of a woman’s identity, such as racism or transphobia; targeted harassment; privacy violations such as doxing (uploading private identifying information publicly to cause alarm or distress); and the sharing of sexual or intimate images of a woman without her consent. The aim of this violence and abuse is to create a hostile online environment for women with the goal of shaming, intimidating, degrading, belittling and ultimately silencing them."  
+[Source](https://www.amnesty.org/en/latest/research/2018/12/rights-today-2018-violence-against-women-online/)
+
+## Tactical Technology Collective
+
+From [Online Harassment of Politically - Active Women](https://xyz.informationactivism.org/en/online-harassment-of-politically-active-women-overview)  
+
+About the ongoing lack of definitional clarity:  
+
+"First of all, most of the terms associated with the concept of online harassment have changed and evolved over the past decade, as academics, practitioners and policy makers have developed new understandings and approaches. Secondly, most definitions are either too academic, legal or technical, which makes it difficult for everyday users of digital technologies to easily understand this fundamental problem."
+
+### Definitions
+
+**Online harassment**: The use of the digital technologies to harass, threaten and/or attack a person or community  
+
+**Cyber harassment**: Relating to all kinds of harassment that take place on the internet and are exercised through digital devices  
+
+**Online gendered harassment**: Harassment of individuals and/or communities based on their gender identity, specifically targeting women, trans*, queer, non-binary and gender non-conforming individuals  
+
+**Online abuse**: Abusive behaviour incited through digital technologies to attack, threaten, intimidate or incite violence on individuals and/or communities  
+
+**Tech-mediated violence against women/ tech-related violence against Women (VAW)/ online violence against women**: An umbrella term referring to all types and strategies of violence targeting women online through the use of digital technologies, which includes regulating their use of digital devices, limiting their ownership of devices, surveilling their online activity, as well as online harassment and abuse  
+
+**Online Gender Based Violence**: Violence incited on women, trans*, queer, non-binary and gender non-conforming individuals as a direct consequence of their gender identity through the use of digital technologies  
+
+**Cyber violence against women and girls**: A term specifically established and used by the UN Broadband Commission and UN Women to refer to online harassment targeting women and girls  
+
+They additionally define a wide range of abusive [tactics](https://xyz.informationactivism.org/en/online-harassment-of-politically-active-women-introduction)
+
+
+
