@@ -31,23 +31,26 @@ Harassment is unlawful discrimination under the Equality Act 2010 if it’s beca
 
 The Equality Act calls these things protected characteristics. Harassment because of one of these characteristics is called harassment related to a protected characteristic.
 
+## Misogyny Hate Crime Policy - Nottinghamshire Police Force
+Nottinghamshire Police made history in 2016 by becoming the first force in the country to recognise misogyny as a hate crime. The additional category applies to a range of incidents reported to the police, from street harassment through to physical intrusions on women’s space. This is defined as:
+
+*Incidents against women that are motivated by an attitude of a man towards a woman and includes behaviour targeted towards a woman by men simply because they are a woman.*
+
+The new misogyny category acts as a flag or ‘qualifier’ on the incident log, rather than defining the incident itself. The offence is not changed – so for example, an incident of anti-social behaviour would become anti-social behaviour with a ‘misogyny hate crime qualifier’. It is important to understand that no new crimes are created as a result of this policy change – despite what you may have read in the media.
+
 ## Sex Discrimination Law Review - Fawcett Society
 ### Hate Crime and Misogyny
 
-The law currently treats hate crimes relating to different protected characteristics differently. Crimes
-motivated by misogyny are not currently statutorily regarded as hate crimes.
+**What is a hate crime?**
+ 
+Hate crime, as defined by the CPS and National Police Chiefs’ Council, is:
 
-Hate crime against women and girls is a cause and consequence of gender inequality and should be
-treated as unlawful. It is important that the hate crime in question is misogyny hate crime, not gender hate crime, recognising the direction of the power imbalance within society. This would be consistent with the one-directional nature of transgender or disability hate crime.
+*…any criminal offence which is perceived by the victim or any other person, to be motivated by a hostility or prejudice based on a person's race or perceived race; religion or perceived religion; sexual orientation or perceived sexual orientation; disability or perceived disability and any crime motivated by a hostility or prejudice against a person who is transgender or perceived to be transgender.*
 
-Some police forces, including Nottinghamshire and North Yorkshire, have already begun recording
-misogyny hate crime and hate incidents. All police forces should be required to recognise misogyny
-as a hate crime for recording purposes – and police computer systems should be developed to ensure they are able to record intersectional experiences of hate crime, which they are currently unable to do. But this alone is not sufficient. Enhanced sentencing for offences motivated by hostility towards people based on other protected characteristics recognises that those offences are especially harmful to individuals and society. This is certainly the case for misogyny, and so it should be introduced as a hate crime for enhanced sentencing purposes, and included in decisions about the wider hate crime framework.
+Criminal offences can be categorised as hate crime. But police can also record an incident as a hate incident if the victim perceives that it was similarly motivated, regardless of whether it is a criminal offence or proceeds to prosecution. 
 
-Intimidating behaviour outside abortion clinics represents an organised campaign of harassment targeted at a vulnerable group of women, falling outside the traditional limits of a protest. There is a limit to what police can do in these cases, and recent use by councils of Public Spaces Protection Orders may be open to legal challenge. Government failure to take action may constitute a breach of women’s Article 8 rights under the Human Rights Act 1998 – we recommend that Government legislate for the adoption of buffer zones, as used around vivisection clinics and in a number of other countries.
+Police are required to monitor the five strands of hate crime listed above but can add others to monitor. On this basis, Nottinghamshire Police now record incidents of misogyny. Greater Manchester has extended monitoring to include hostility towards alternative cultures and Merseyside to hostility to sex workers.
 
-Online abuse of women and girls is widespread, and has a very real censoring impact. Social media platforms must take action. The Panel also heard from a number of submissions that social media users are often unaware that their location is being tracked by apps as a result of them having geo-location “on” by default.
+Currently the law treats hate crimes relating to the various protected characteristics differently. It makes provision for hate crime as a ground for enhanced sentencing in relation to race, religion, disability, sexual orientation or transgender identity. It makes provision for certain offences such as assault to be prosecuted as an aggravated offence in relation to race or religion, with longer maximum sentences. It also provides for “stirring up hatred” offences in relation to race and religion.
 
-This can leave women and girls vulnerable to abusive men. Default-”on” geolocation is an unnecessary risk to women’s safety, and should be changed by platforms or legislated for if necessary.
-
-
+The Law Commission examined and reported on hate crime offences in 2014. They supported the principle of applying aggravated offences to the current five characteristics and recommended that a further, fuller review be set up to examine hate crime offences, their rationale and effect as well as whether they should be extended to cover further grounds such as gender.3 This has not yet been commissioned by the Government.
