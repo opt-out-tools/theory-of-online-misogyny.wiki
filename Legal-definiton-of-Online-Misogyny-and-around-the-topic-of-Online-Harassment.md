@@ -32,6 +32,7 @@ Harassment is unlawful discrimination under the Equality Act 2010 if it’s beca
 The Equality Act calls these things protected characteristics. Harassment because of one of these characteristics is called harassment related to a protected characteristic.
 
 ## Sex Discrimination Law Review - Fawcett Society
+### Hate Crime and Misogyny
 
 The law currently treats hate crimes relating to different protected characteristics differently. Crimes
 motivated by misogyny are not currently statutorily regarded as hate crimes.
