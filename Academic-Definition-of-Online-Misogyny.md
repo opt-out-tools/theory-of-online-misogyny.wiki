@@ -10,7 +10,7 @@ A useful distinction between misogyny and sexism has been summarised by Kate Man
 
 '**Sexism** should be understood primarily as the "justification" brand of a patriarchal order, which consists in ideology that has the overall function of rationalizing and justifying patriarchal social relations.'
 
-Debbie Ging argues that the 'concept of misogyny... almost always entails some form of harm; either directly in the form of psychological, professional, reputational, or, in some cases, physical harm; or indirectly, in the sense that it makes the internet a less equal, less safe, or less inclusive space for women and girls' (p.516, Ging, 2018)
+Debbie Ging argues that the 'concept of misogyny... almost always entails some form of harm; either directly in the form of psychological, professional, reputational, or, in some cases, physical harm; or indirectly, in the sense that it makes the internet a less equal, less safe, or less inclusive space for women and girls' (p.516, Ging, 2018) She goes on to reinforce that 'online misogyny becomes a punitive means of violent reinforcement of gendered power relations.' (p.519, Ging, 2018)
 
 ## Academic Terminologies of Online Misogyny
 
