@@ -10,7 +10,9 @@ https://www.ted.com/talks/kimberle_crenshaw_the_urgency_of_intersectionality?lan
 
 'While we received far fewer submissions from the global south, the papers from China, India, and South Korea indicate that there are considerably different concerns at stake in each of these places, and point to an urgent need for continued research on this topic beyond the Anglophone world/global north. In addition to this, there is a need for more intersectional work, which considers how online misogyny intersects with other forms of abuse such as racism, homophobia, classism, and ableism, not least because this is so important in terms of informing responses, whether at platform policy, legal, or activist level.' - (Ging, 2018) 
 
-A response to online misogyny which does not take into account the intersections of identity risks us becoming complicit in the issue. It is extremely important that we consider those of us who are most oppressed when navigating this issue. Similarly, collaboration with organisations in non-Anglophone countries
+A response to online misogyny needs to take into account the intersections of identity risks to ensure our tools don't just serve a certain demographic of women. It is extremely important that we consider those of us who are most oppressed when navigating this issue. 
+
+Collaboration with organisations in non-Anglophone countries would help this. 
 
 # Misogynoir
 
