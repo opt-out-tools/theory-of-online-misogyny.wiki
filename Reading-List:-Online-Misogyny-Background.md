@@ -59,6 +59,8 @@ Jane, E. A. (2015). Flaming? What flaming? The pitfalls and potentials of resear
 
 Jane, E. A. (2014). **“Your a Ugly, Whorish, Slut”** Feminist Media Studies, 14(4), 531–546. https://doi.org/10.1080/14680777.2012.741073
 
+Manne, K. (2017). **Down Girl, The Logic of Misogyny**. Oxford University Press, https://www.oxfordscholarship.com/view/10.1093/oso/9780190604981.001.0001/oso-9780190604981
+
 Marwick, A. E., & Caplan, R. (2018). **Drinking male tears: language, the manosphere, and networked harassment**. Feminist Media Studies, 18(4), 543–559. https://doi.org/10.1080/14680777.2018.1450568
 
 Massanari, A. L., & Chess, S. (2018). **Attack of the 50-foot social justice warrior: the discursive construction of SJW memes as the monstrous feminine**. Feminist Media Studies, 18(4), 525–542. https://doi.org/10.1080/14680777.2018.1447333
