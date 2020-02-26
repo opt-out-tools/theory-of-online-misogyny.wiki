@@ -1,5 +1,9 @@
 This article collects qualitative and quantitative findings about online harassment and misogyny from empirical studies and reports.
 
+## WMC Speech Project, collection of findings with sources
+
+https://www.womensmediacenter.com/speech-project/research-statistics
+
 ## Pew Research Center, Online Harassment 2017
 
 Findings based on a nationally representative survey among US adult internet users (n=4248). See full report [here](https://www.pewresearch.org/internet/2017/07/11/online-harassment-2017/), and all associated files and graphics [here](https://www.pewresearch.org/internet/2017/07/11/online-harassment-2017/pi_2017-07-11_online-harassment_0-01/).
